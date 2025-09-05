@@ -86,8 +86,18 @@ class InternalReq {
 + int destFloor
   }
 
-class DIRECTION { <<enum>> UP DOWN }
-class ELEVATOR_STATUS { <<enum>> IDLE MOVING NOT_WORKING }
+class DIRECTION {
+<<enum>>
+UP
+DOWN
+}
+
+class ELEVATOR_STATUS {
+<<enum>>
+IDLE
+MOVING
+NOT_WORKING
+}
 
 ElevatorSystem --> ElevatorManager
 ElevatorSystem --> ExternalReqProcessor
